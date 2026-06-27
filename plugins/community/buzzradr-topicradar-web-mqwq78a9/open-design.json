@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "buzzradr-topicradar-web-mqwq78a9",
+  "title": "BuzzRadr 落地迁移指南（topicRadar-web 仓库）",
+  "version": "0.1.0",
+  "description": "把已锁定的 BuzzRadr 设计基准（脉冲红主色 + hot 拉开 + `--br-` 前缀 + 全状态 + 暗色）回写到真实仓库。 按顺序执行 5 步；每步独立可验证，建议拆成独立 commit。",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

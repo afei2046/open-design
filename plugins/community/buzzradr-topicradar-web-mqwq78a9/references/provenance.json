@@ -1,0 +1,19 @@
+{
+  "candidateId": "120012de-a2ab-4e3e-90ac-4d0c34341c4b",
+  "projectId": "d2cbf4aa-2e33-4485-9ef3-b8e766407108",
+  "runId": "f16ce7e1-d307-4c6a-93c0-9cf4e6517056",
+  "conversationId": "dca77c09-5991-49f1-8cf3-b1f473215140",
+  "provenance": {
+    "summary": "Detected from buzzradr-migration.md after a successful run.",
+    "detectedAt": 1782586638345
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "buzzradr-migration.md",
+      "label": "buzzradr-migration.md",
+      "size": 13452,
+      "copied": true
+    }
+  ]
+}
